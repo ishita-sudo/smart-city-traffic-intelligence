@@ -1,0 +1,68 @@
+const sampleTraffic = [
+  {
+    id: 'junction-01',
+    name: 'Central Ave & 3rd St',
+    trafficVolume: 82,
+    laneCapacity: 5,
+    autoOptimize: true,
+    greenTime: 45,
+  },
+  {
+    id: 'junction-02',
+    name: 'Maple Blvd & 9th Ave',
+    trafficVolume: 64,
+    laneCapacity: 4,
+    autoOptimize: false,
+    greenTime: 35,
+  },
+  {
+    id: 'junction-03',
+    name: 'Elm St & Oak Dr',
+    trafficVolume: 91,
+    laneCapacity: 6,
+    autoOptimize: true,
+    greenTime: 50,
+  },
+  {
+    id: 'junction-04',
+    name: 'River Rd & Pine St',
+    trafficVolume: 47,
+    laneCapacity: 3,
+    autoOptimize: false,
+    greenTime: 30,
+  },
+  {
+    id: 'junction-05',
+    name: 'Broadway & 12th St',
+    trafficVolume: 74,
+    laneCapacity: 5,
+    autoOptimize: true,
+    greenTime: 42,
+  },
+  {
+    id: 'junction-06',
+    name: 'State Hwy & Lincoln',
+    trafficVolume: 88,
+    laneCapacity: 4,
+    autoOptimize: true,
+    greenTime: 48,
+  },
+  {
+    id: 'junction-07',
+    name: 'Harbor Ave & Main St',
+    trafficVolume: 55,
+    laneCapacity: 5,
+    autoOptimize: false,
+    greenTime: 36,
+  },
+  {
+    id: 'junction-08',
+    name: 'Elmwood Pkwy & 5th Ave',
+    trafficVolume: 70,
+    laneCapacity: 4,
+    autoOptimize: true,
+    greenTime: 40,
+  },
+];
+
+export default sampleTraffic;
